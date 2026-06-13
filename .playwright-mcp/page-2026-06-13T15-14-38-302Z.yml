@@ -1,0 +1,31 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: Founder war-room
+          - generic [ref=e7]: Local state only
+        - heading "AI Project Planner" [level=1] [ref=e8]
+        - paragraph [ref=e9]: Turn a rough product idea into an editable brief, route map, conceptual data model, build phases, and a copyable coding-agent starter prompt.
+      - generic [ref=e10]:
+        - complementary [ref=e11]:
+          - generic [ref=e12]:
+            - generic [ref=e13]:
+              - generic [ref=e14]: OpenRouter
+              - generic [ref=e15]: Non-streaming
+            - generic [ref=e16]: Rough Idea
+            - textbox "Rough Idea" [ref=e17]:
+              - /placeholder: Describe the app you want to plan...
+              - text: AI project planner that turns rough app ideas into tutorial-sized build briefs
+            - generic [ref=e18]:
+              - button "AI meal planner for busy parents" [ref=e19]
+              - button "Local event finder for students" [ref=e20]
+              - button "Habit tracker for remote teams" [ref=e21]
+            - button "Generate project brief" [ref=e22]
+          - generic [ref=e23]: Generate a brief to see the read-only conceptual data model graph.
+        - generic [ref=e25]:
+          - paragraph [ref=e26]: empty desk
+          - heading "Start with a messy idea." [level=2] [ref=e27]
+          - paragraph [ref=e28]: The generated workspace stays editable in local state only. No auth, database, persistence, or payments are added.
+  - button "Open Next.js Dev Tools" [ref=e34] [cursor=pointer]:
+    - img [ref=e35]

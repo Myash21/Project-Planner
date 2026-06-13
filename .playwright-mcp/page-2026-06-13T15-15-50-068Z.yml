@@ -1,0 +1,112 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: Founder war-room
+          - generic [ref=e7]: Local state only
+        - heading "AI Project Planner" [level=1] [ref=e8]
+        - paragraph [ref=e9]: Turn a rough product idea into an editable brief, route map, conceptual data model, build phases, and a copyable coding-agent starter prompt.
+      - generic [ref=e10]:
+        - complementary [ref=e11]:
+          - generic [ref=e12]:
+            - generic [ref=e13]:
+              - generic [ref=e14]: OpenRouter
+              - generic [ref=e15]: Streaming
+            - generic [ref=e16]: Rough Idea
+            - textbox "Rough Idea" [ref=e17]:
+              - /placeholder: Describe the app you want to plan...
+              - text: AI project planner that turns rough app ideas into tutorial-sized build briefs
+            - generic [ref=e18]:
+              - button "AI meal planner for busy parents" [ref=e19]
+              - button "Local event finder for students" [ref=e20]
+              - button "Habit tracker for remote teams" [ref=e21]
+            - button "Generating..." [disabled]
+          - generic [ref=e23]: Generate a brief to see the read-only conceptual data model graph.
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - paragraph [ref=e42]: brief
+              - heading "App Summary" [level=2] [ref=e43]
+            - textbox [ref=e45]: A lightweight AI-powered tool that transforms vague app concepts into structured, manageable project briefs. It breaks down large ideas into 'tutorial-sized' milestones, defining specific features, tech stacks, and data models to make building easier for beginners and solo developers.
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - paragraph [ref=e48]: audience
+              - heading "Target Users" [level=2] [ref=e49]
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - textbox "Target user" [ref=e53]: Beginner developers looking for learning paths
+                - button "Remove" [ref=e54]
+              - generic [ref=e55]:
+                - textbox "Target user" [ref=e56]: Solo founders prototyping MVPs
+                - button "Remove" [ref=e57]
+              - generic [ref=e58]:
+                - textbox "Target user" [ref=e59]: Coding agents needing structured instructions
+                - button "Remove" [ref=e60]
+              - generic [ref=e61]:
+                - textbox "Target user" [ref=e62]: Technical educators creating curriculum
+                - button "Remove" [ref=e63]
+              - button "Add" [ref=e64]
+          - generic [ref=e65]:
+            - generic [ref=e66]:
+              - paragraph [ref=e67]: scope
+              - heading "Core Features" [level=2] [ref=e68]
+            - generic [ref=e70]:
+              - generic [ref=e71]:
+                - textbox "Core feature" [ref=e72]: Idea-to-Brief Generator (LLM powered)
+                - button "Remove" [ref=e73]
+              - generic [ref=e74]:
+                - textbox "Core feature" [ref=e75]: Complexity Scoping (breaking ideas into micro-tasks)
+                - button "Remove" [ref=e76]
+              - generic [ref=e77]:
+                - textbox "Core feature" [ref=e78]: Tech Stack Recommender
+                - button "Remove" [ref=e79]
+              - generic [ref=e80]:
+                - textbox "Core feature" [ref=e81]: Interactive Brief Editor
+                - button "Remove" [ref=e82]
+              - generic [ref=e83]:
+                - textbox "Core feature" [ref=e84]: One-click 'Copy for Coding Agent' export
+                - button "Remove" [ref=e85]
+              - button "Add" [ref=e86]
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - paragraph [ref=e89]: stack
+              - heading "Recommended Tech Stack" [level=2] [ref=e90]
+            - generic [ref=e92]:
+              - generic [ref=e93]:
+                - textbox "Tech stack item" [ref=e94]: Next.js (App Router)
+                - button "Remove" [ref=e95]
+              - generic [ref=e96]:
+                - textbox "Tech stack item" [ref=e97]: Tailwind
+                - button "Remove" [ref=e98]
+              - button "Add" [ref=e99]
+          - generic [ref=e100]:
+            - generic [ref=e101]:
+              - paragraph [ref=e102]: routes
+              - heading "Pages and Routes" [level=2] [ref=e103]
+            - button "Add route" [ref=e106]
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - paragraph [ref=e109]: model
+              - heading "Conceptual Data Model" [level=2] [ref=e110]
+            - button "Add entity" [ref=e113]
+          - generic [ref=e114]:
+            - generic [ref=e115]:
+              - paragraph [ref=e116]: phases
+              - heading "Build Phases" [level=2] [ref=e117]
+            - button "Add phase" [ref=e120]
+          - generic [ref=e121]:
+            - generic [ref=e122]:
+              - paragraph [ref=e123]: risk
+              - heading "Risks and Edge Cases" [level=2] [ref=e124]
+            - button "Add" [ref=e127]
+          - generic [ref=e128]:
+            - generic [ref=e129]:
+              - paragraph [ref=e130]: handoff
+              - heading "Starter Prompt" [level=2] [ref=e131]
+            - generic [ref=e132]:
+              - textbox [ref=e133]
+              - button "Copy prompt" [ref=e134]
+  - button "Open Next.js Dev Tools" [ref=e34] [cursor=pointer]:
+    - img [ref=e35]
+  - alert [ref=e38]
